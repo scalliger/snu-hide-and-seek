@@ -1,0 +1,43 @@
+/* The public review wall. Same paper, ink and course-purple as the game map. */
+body { background: var(--paper); }
+.wall { max-width: 1040px; margin: 0 auto; padding: calc(14px + var(--safe-t)) 18px calc(40px + var(--safe-b)); }
+.wall-head { border-bottom: 2px solid var(--ink); padding-bottom: 16px; }
+.wall-back { display: inline-block; padding: 10px 0; font-weight: 700; color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }
+.wall-head h1 { font-family: var(--f-display); font-stretch: 140%; font-weight: 900; font-size: clamp(58px, 17vw, 132px); line-height: 0.82; letter-spacing: -0.01em; margin: 18px 0 14px; }
+.wall-lede { margin: 0; max-width: 46ch; font-size: 17px; }
+.wall-grid { display: grid; gap: 8px; }
+.wall-sum { padding: 20px 0; border-bottom: 2px solid var(--ink); }
+.wall-sum[hidden] { display: none; }
+.ws-avg { display: flex; align-items: center; gap: 14px; margin: 0; }
+.ws-num { font-family: var(--f-display); font-stretch: 130%; font-weight: 900; font-size: 84px; line-height: 0.85; font-variant-numeric: tabular-nums; }
+.ws-stars { font-size: 26px; letter-spacing: 2px; color: var(--purple); }
+.dim { color: var(--line); }
+.ws-n { margin: 8px 0 16px; color: var(--muted); }
+.ws-dist { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; max-width: 360px; }
+.ws-dist li { display: grid; grid-template-columns: 30px 1fr 34px; align-items: center; gap: 10px; font-size: 14px; }
+.ws-k { font-weight: 700; }
+.ws-track { height: 12px; }
+.ws-bar { display: block; height: 100%; background: var(--purple); border-radius: 0 4px 4px 0; }
+.ws-c { text-align: right; font-variant-numeric: tabular-nums; color: var(--ink); }
+.wall-filter { margin: 20px 0 6px; max-width: 420px; }
+.wall-filter[hidden] { display: none; }
+.wall-list { display: grid; }
+.rv { padding: 18px 0 18px; border-bottom: 1px solid var(--line); }
+.rv.low { position: relative; padding-left: 18px; }
+.rv.low::before { content: ''; position: absolute; left: 0; top: 18px; bottom: 18px; width: 6px; background: repeating-linear-gradient(135deg, var(--purple) 0 3px, transparent 3px 7px); }
+.rv-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.rv-stars { font-size: 19px; letter-spacing: 1px; color: var(--purple); }
+.rv time { font-size: 13px; color: var(--muted); }
+.rv-x { margin: 8px 0 0; font-size: 19px; line-height: 1.45; max-width: 60ch; overflow-wrap: anywhere; }
+.rv-x.none { font-size: 15px; color: var(--muted); }
+.wall-msg { color: var(--muted); padding: 24px 0; margin: 0; }
+.wall-empty { padding: 28px 0; }
+.wall-empty p:first-child { font-family: var(--f-display); font-weight: 900; font-size: 28px; margin: 0 0 6px; }
+.wall-empty p { margin: 0 0 18px; max-width: 46ch; }
+.wall-foot { margin-top: 36px; border-top: 2px solid var(--ink); padding-top: 12px; }
+.made { font-weight: 700; margin: 0; }
+@media (min-width: 820px) {
+  .wall-grid { grid-template-columns: 320px 1fr; gap: 48px; align-items: start; }
+  .wall-sum { position: sticky; top: 18px; border-bottom: 0; }
+  .wall-filter { margin-top: 20px; }
+}

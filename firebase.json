@@ -1,0 +1,42 @@
+{
+  "database": {
+    "rules": "database.rules.json"
+  },
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "database.rules.json",
+      "*.md",
+      "*.bat",
+      "*.py",
+      "*.ps1",
+      "**/.*",
+      "**/node_modules/**",
+      "*.mp4",
+      "*.wav",
+      "*.png",
+      "voice/**",
+      "linkedin-slides/**",
+      "instagram-carousel/**",
+      "lions/**",
+      "voice-clips/**",
+      "*.txt",
+      "*.pdf",
+      "*.jpg",
+      "new-look/**",
+      "*.log"
+    ],
+    "headers": [
+      {
+        "source": "**/*.@(js|css|html|webmanifest)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      }
+    ]
+  }
+}

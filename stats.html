@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" data-theme="night">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#17141d">
+  <title>SNU Hide &amp; Seek stats</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/stats.css">
+</head>
+<body>
+  <main class="stats" id="stats">
+    <header class="st-head">
+      <div>
+        <h1>Your stats</h1>
+        <p class="st-sub" id="st-sub">Only you can see this page.</p>
+      </div>
+      <div class="st-actions" id="st-actions"></div>
+    </header>
+    <div id="st-body"><p class="st-loading">Loading…</p></div>
+  </main>
+  <div id="toasts" aria-live="polite"></div>
+  <script type="module" src="js/stats.js"></script>
+</body>
+</html>

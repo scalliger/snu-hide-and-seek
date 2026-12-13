@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-theme="night">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#17141d">
+  <title>Review wall · SNU Hide &amp; Seek</title>
+  <meta name="description" content="What players say after an unofficial, student-made game of hide and seek across the Shiv Nadar University campus.">
+  <meta property="og:title" content="SNU Hide &amp; Seek: the review wall">
+  <meta property="og:description" content="What SNU students say after playing hide and seek across the whole campus.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/wall.css">
+</head>
+<body>
+  <main class="wall">
+    <header class="wall-head">
+      <a class="wall-back" href="./">Play the game</a>
+      <h1>Review<br>wall</h1>
+      <p class="wall-lede">What players said after their games. No names are shown here.</p>
+    </header>
+    <div class="wall-grid">
+      <aside class="wall-sum" id="sum" aria-label="Rating summary"></aside>
+      <section class="wall-main">
+        <div class="seg wall-filter" role="group" aria-label="Show reviews" id="filter" hidden>
+          <button type="button" data-f="all" aria-pressed="true">All</button>
+          <button type="button" data-f="loved" aria-pressed="false">Loved it</button>
+          <button type="button" data-f="brutal" aria-pressed="false">Brutal</button>
+        </div>
+        <div id="list" class="wall-list" aria-live="polite"><p class="wall-msg">Loading reviews…</p></div>
+      </section>
+    </div>
+    <footer class="wall-foot">
+      <p class="made" id="made"></p>
+      <p class="credit">Unofficial student project. Not affiliated with or endorsed by Shiv Nadar University.</p>
+      <p class="credit">Map data © OpenStreetMap contributors</p>
+    </footer>
+  </main>
+  <script type="module" src="js/wall.js"></script>
+</body>
+</html>
