@@ -4,11 +4,12 @@
 
 **Play:** https://snu-hide-and-seek.web.app
 
-## Launch night
+## So far
 
-- **62 players** in a single night
-- **38 playing at the same time**
-- **27 players** in the biggest game
+- **119 players** across **22 games** (about 10 per game)
+- **38 playing at the same time** on the busiest night
+- **4.7★** average rating from players
+- Most new players arrive through invite links from friends
 
 ## Watch it in action
 
